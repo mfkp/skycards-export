@@ -6,7 +6,7 @@ param(
 
 $ErrorActionPreference = "Stop"
 
-$SkycardsVersion = "2.3.5"
+$SkycardsVersion = "2.4.0"
 $OkhttpVersion = "4.12.0"
 
 function Fail {
